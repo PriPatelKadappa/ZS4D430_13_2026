@@ -1,0 +1,11 @@
+@Metadata.layer: #CUSTOMER
+annotate view Z13_C_EMPLOYEEQUERYPP
+    with parameters
+    @EndUserText.label: 'Currency Conversion Date'
+        p_date
+{
+    @EndUserText.label: 'Department Assistant'
+ AssistantName;
+
+    
+}
